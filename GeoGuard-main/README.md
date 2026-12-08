@@ -141,3 +141,30 @@ GeoGuard combines live external environmental feeds with simulated demonstration
 | Project Type | GIS-Based Disaster-Management Decision Support |
 
 ---
+## Screenshots
+
+### 1. District Command Center (`dashboard.png`)
+Real-time overview of monitored habitations, P1 urgent red zones, safe relocation site capacity, regional vulnerability breakdown, and live hazard alerts.
+
+![District Command Center](./screenshots/dashboard.png)
+
+---
+
+### 2. Hazard Map & 3D Twin (`gis-map.png`)
+Interactive MapLibre GL geospatial view with flood, landslide, and seismic overlays, candidate relocation sites, and habitation-level vulnerability intelligence with AI risk rationale.
+
+![Hazard Map & 3D Twin](./screenshots/gis-map.png)
+
+---
+
+### 3. Hazard Intelligence Center & Disaster Management (`disaster-management.png`)
+Cross-hazard monitoring across earthquakes, landslides, floods, and cyclones with multi-hazard layer toggles and a chronological hazard event timeline.
+
+![Hazard Intelligence Center & Disaster Management](./screenshots/disaster-management.png)
+
+---
+
+### 4. Relocation Progress & Monitoring Dashboard (`relocation-tracker.png`)
+Operational tracking of approved habitation relocations, including population moved, destination housing readiness, water/power grids, active transit buses, and medical camp status.
+
+![Relocation Progress & Monitoring Dashboard](./screenshots/relocation-tracker.png)
